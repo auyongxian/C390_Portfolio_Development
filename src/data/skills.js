@@ -1,0 +1,11 @@
+/* 8 skill areas. Each one lists the projects and work experience that prove it. */
+export const SKILLS = [
+  { name: "UI/UX design", tools: ["User flows", "Information architecture", "Usability"], blurb: "Designing websites around what users need to do, so tasks feel obvious.", projects: ["food-express", "shareplate"], exp: [] },
+  { name: "Wireframing & prototyping", tools: ["Adobe XD", "Wireframes", "Clickable prototypes"], blurb: "Turning ideas into sketches, then into prototypes people can click through.", projects: ["food-express"], exp: [] },
+  { name: "Understanding users", tools: ["Observation", "Empathy", "Feedback"], blurb: "Years of face-to-face service taught me how real people get stuck and what helps them.", projects: ["food-express", "shareplate"], exp: ["Barista, Chagee", "Service Crew, McDonald's", "Wedding Banquet Server, Atico", "Volunteer, Meals On Wheels"] },
+  { name: "Visual & layout design", tools: ["Typography", "Colour", "Spacing", "Responsive layout"], blurb: "Clear hierarchy so the most important thing on a page is seen first.", projects: ["food-express"], exp: [] },
+  { name: "Building what I design", tools: ["HTML", "CSS", "JavaScript", "React", "Node.js", "MongoDB"], blurb: "A supporting skill: I can build my own designs, front end to database, which keeps them realistic.", projects: ["shareplate"], exp: [] },
+  { name: "Website content", tools: ["Copywriting", "Product content"], blurb: "Writing clear website content for a retail business's customers.", projects: [], exp: ["Retail Assistant, Vue Tech"] },
+  { name: "Attention to detail", tools: ["Quality checks", "Test cases", "Stock and invoices"], blurb: "Making sure cameras, shipments, orders and chatbots are right the first time.", projects: ["edgecases"], exp: ["Freelance Event Crew, Crew Events", "Warehouse Packer, DHL", "Retail Assistant, Vue Tech"] },
+  { name: "Teamwork & collaboration", tools: ["Team projects", "Event crew", "Service teams"], blurb: "Working in teams where everyone depends on each other, from event crews to a four-person AI project.", projects: ["edgecases", "shareplate"], exp: ["Barista, Chagee", "Freelance Event Crew, Crew Events", "Service Crew, McDonald's"] }
+];
