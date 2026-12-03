@@ -31,13 +31,13 @@ export const SITE = {
     ph("I'm looking for a UI/UX internship where I can design for real users and learn from an experienced team.")
   ],
   log: [
-    ["Dec 2026", "Portfolio live for the C390 Milestone 2 review"],
-    ["Jun 2026", "Started as a Barista at Chagee"],
-    [ph("2026"), "Led communications and testing for the SME Assist AI chatbot (C240)"],
-    [ph("2026"), "Built SharePlate, a volunteer delivery booking app, for C270 DevOps Essentials"],
-    ["Oct 2025", "Started volunteering with Meals On Wheels"],
-    [ph("Aug 2024"), "Designed Food Express, a restaurant ordering app, in Adobe XD"],
-    ["2024", "Received the Edusave Award (MOE) and ITE Top 10% Award"]
+    ["Dec 2026", "Portfolio live for the C390 Milestone 2 review", "Milestone"],
+    ["Jun 2026", "Started as a Barista at Chagee", "Work"],
+    [ph("2026"), "Led communications and testing for the SME Assist AI chatbot (C240)", "Project"],
+    [ph("2026"), "Built SharePlate, a volunteer delivery booking app, for C270 DevOps Essentials", "Project"],
+    ["Oct 2025", "Started volunteering with Meals On Wheels", "Volunteer"],
+    [ph("Aug 2024"), "Designed Food Express, a restaurant ordering app, in Adobe XD", "Project"],
+    ["2024", "Received the Edusave Award (MOE) and ITE Top 10% Award", "Award"]
   ],
   experience: [
     ["Jun 2026 – Present", "Barista", "Chagee", ph("Prepare tea drinks to order, serve customers at the counter and keep the bar clean and stocked."), "chagee"],

@@ -1,4 +1,4 @@
-/* Layout: a "build log" portfolio. Sticky top nav, one view per hash, every project is a numbered case file. */
+/* Layout: a dark case-file portfolio. Sticky top nav, one view per hash, every project is a numbered case file. */
 :root {
   --bg: #0E1219;          /* ink, blue-biased */
   --surface: #151B25;     /* raised panels */
@@ -89,6 +89,12 @@ section.view { padding-block: 56px 80px; animation: rise .35s ease both; }
 .log li { display: grid; grid-template-columns: 6.2rem minmax(0, 1fr); gap: 12px; padding: 10px 16px; font-size: .92rem; }
 .log li time { white-space: nowrap; font: 500 var(--s-1)/1.6 var(--f-mono); color: var(--accent); font-variant-numeric: tabular-nums; }
 .log li span { min-width: 0; }
+.log li .kind { display: block; width: fit-content; margin-bottom: 4px; font: 500 .66rem/1 var(--f-mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 4px 8px; }
+.log li .kind.k-project { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+.log li .kind.k-work { color: #7FB8FF; border-color: color-mix(in srgb, #7FB8FF 40%, transparent); }
+.log li .kind.k-volunteer { color: #5BD38A; border-color: color-mix(in srgb, #5BD38A 40%, transparent); }
+.log li .kind.k-award { color: #E9A6FF; border-color: color-mix(in srgb, #E9A6FF 40%, transparent); }
+.log li + li { border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
 .home-block { margin-top: 72px; display: grid; gap: 20px; }
 .row-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; }
 .row-head h2 { font-size: var(--s2); }

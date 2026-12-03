@@ -29,9 +29,9 @@ export default function Home() {
             <a className="btn" href="#contact">Get in touch</a>
           </div>
         </div>
-        <div className="log" aria-label="Build log">
-          <div className="log-head"><span className="label">Build log</span><span className="label">latest first</span></div>
-          <ol>{SITE.log.map(([d, t], i) => <li key={i}><time><T v={d} /></time><span>{t}</span></li>)}</ol>
+        <div className="log" aria-label="My journey so far">
+          <div className="log-head"><span className="label">My journey so far</span><span className="label">newest first</span></div>
+          <ol>{SITE.log.map(([d, t, k], i) => <li key={i}><time><T v={d} /></time><span><em className={"kind k-" + k.toLowerCase()}>{k}</em>{t}</span></li>)}</ol>
         </div>
       </div>
       <div className="home-block">
